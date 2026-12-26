@@ -4,7 +4,7 @@
 ![SonarQube](https://img.shields.io/badge/SonarQube-9.x-orange)
 ![Qiskit](https://img.shields.io/badge/Qiskit-supported-purple)
 
----
+<img width="2172" height="724" alt="sonarQiskit research plugin logo" src="https://github.com/user-attachments/assets/ce6e4ca9-dc67-4310-8e53-b7b32da4c31e" />
 
 ## 💡 Overview
 

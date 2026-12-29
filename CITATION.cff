@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+title: SonarQiskit
+version: 2.0.0
+message: "Cite this software version. Authorship covers original contributions. See NOTICE.md for attribution."
+authors:
+  - family-names: "Díaz-Muñoz"
+    given-names: "Ana"
+    orcid: "https://orcid.org/0000-0001-6515-8835"
+repository-code: "https://github.com/anadiazmunoz/SonarQiskit"
+license: EUPL-1.2
